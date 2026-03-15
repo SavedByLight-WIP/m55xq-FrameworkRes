@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (MX Security SignApk)
+SHA-256-Digest-Manifest: u/O3DIlsLsx/72FqB1hiZY2ZhvUX7BmFa/gJsY3Sb5E=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: C8GemUlnZuMoNcLqJezxNZQg4b9If9cff4hBjt6/vCw=
+
+Name: SEC-INF/buildConfirm.crt
+SHA-256-Digest: P3ynqIdbDmwF1PsNloTMDkK1dQ1IUV/iAEjaKUKMbUg=
+
+Name: SEC-INF/buildinfo.xml
+SHA-256-Digest: xZJEx40HliwlFX98U7sSgXBVH+rITPz7mmqLmUksPaI=
+
+Name: res/xml/power_profile.xml
+SHA-256-Digest: pzyFPR4loLEapFoTup3ycgqQBXpgv6he04RHFw+yunk=
+
+Name: resources.arsc
+SHA-256-Digest: hxbsiXcD6BGAApm6cfZq159EzdrABTSmOay47h5z38U=
+
